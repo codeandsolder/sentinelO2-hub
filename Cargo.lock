@@ -953,7 +953,7 @@ dependencies = [
 [[package]]
 name = "sentinel0-proto"
 version = "0.1.0"
-source = "git+https://github.com/codeandsolder/sentinelO2-cloud-core.git?rev=e60e0abebe92aaafb88952a2eece08867feb165a#e60e0abebe92aaafb88952a2eece08867feb165a"
+source = "git+https://github.com/codeandsolder/sentinelO2-cloud-core.git?rev=87074d1f9af5867cdfa8bc4427b416d4c2ec69ef#87074d1f9af5867cdfa8bc4427b416d4c2ec69ef"
 dependencies = [
  "serde",
  "serde_json",
@@ -1051,9 +1051,9 @@ dependencies = [
 
 [[package]]
 name = "sha2"
-version = "0.11.1"
+version = "0.11.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "47d7069beb7d6ac7b9acd1039986e73443f24234f41074da099d6f994ac9ad19"
+checksum = "5b0e5c7d67bc53f435386b2130fdc900488c5703770f6d8a4633060e34288a27"
 dependencies = [
  "cfg-if",
  "cpufeatures",
