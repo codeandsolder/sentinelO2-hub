@@ -953,7 +953,7 @@ dependencies = [
 [[package]]
 name = "sentinel0-proto"
 version = "0.1.0"
-source = "git+https://github.com/codeandsolder/sentinelO2-cloud-core.git?rev=437c350e25716c0333c556dd4ac55e69cfc7c5a8#437c350e25716c0333c556dd4ac55e69cfc7c5a8"
+source = "git+https://github.com/codeandsolder/sentinelO2-cloud-core.git?rev=fc47dc9fb666c9043d7c22ce50bffa2a3ab5ce7f#fc47dc9fb666c9043d7c22ce50bffa2a3ab5ce7f"
 dependencies = [
  "serde",
  "serde_json",
