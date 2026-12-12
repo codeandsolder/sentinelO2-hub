@@ -32,7 +32,7 @@ tokio = { version = "1.53.1", features = ["macros", "rt-multi-thread", "net", "t
 tracing = { version = "0.1.44", default-features = false, features = ["std"] }
 tracing-subscriber = { version = "0.3.23", features = ["env-filter", "fmt"] }
 uuid = { version = "1.23.0", features = ["serde", "v7"] }
-sentinel0-proto = { git = "https://github.com/codeandsolder/sentinelO2-cloud-core.git", rev = "9d3944bfa11c63c17f4e7aa7b5cc93305d673cb1", package = "sentinel0-proto" }
+sentinel0-proto = { git = "https://github.com/codeandsolder/sentinelO2-cloud-core.git", rev = "cb94e24c645951b83996a3b1f73773974b680b7a", package = "sentinel0-proto" }
 
 [workspace.lints.rust]
 unsafe_code = "forbid"
