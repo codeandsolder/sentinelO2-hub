@@ -36,7 +36,7 @@ pub enum IdempotencyError {
 
 impl BeginIdempotency {
     /// An existing invocation is answered without dispatching the operation again.
-    #[must_use]
+    #[must_use = "the response prevents dispatching an existing invocation again"]
     pub fn response(self, client_request_id: &str) -> Option<(u16, Value)> {
         match self {
             Self::Start => None,

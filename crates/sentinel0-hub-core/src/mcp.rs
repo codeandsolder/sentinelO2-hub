@@ -73,7 +73,7 @@ pub enum McpRequestError {
 
 impl McpRequestError {
     /// HTTP status for a rejected MCP envelope, shared by both adapters.
-    #[must_use]
+    #[must_use = "the result determines the HTTP status"]
     pub const fn requires_http_bad_request(&self) -> bool {
         matches!(
             self,
@@ -412,7 +412,7 @@ pub enum McpResponseKind {
 }
 
 /// Convert a decoded HTTP response independently of the transport adapter.
-#[must_use]
+#[must_use = "the returned value is the MCP response"]
 pub fn mcp_http_response(kind: McpResponseKind, success: bool, value: Value) -> Value {
     if !success {
         return if kind == McpResponseKind::ComposedPart {
